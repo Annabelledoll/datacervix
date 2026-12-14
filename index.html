@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Datacervix Software Technology – Software & IT Services, Hyderabad</title>
+<meta name="claude:search" content="Corporate website for Datacervix Software Technology, a Hyderabad software and IT services company with 200+ professionals. Browse services, industries, case studies, careers and a contact form. Navy and cobalt design in the style of large IT services firms like Virtusa and Cognizant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1F44;--navy2:#12305F;--cobalt:#1F5FE0;--teal:#12B5A6;--bg:#fff;--alt:#F1F5FB;--surface:#fff;--ink:#0F1B33;--mute:#56657E;--line:#DCE3EF;--hbg:rgba(255,255,255,.92);
+--fd:'Sora','Segoe UI',system-ui,sans-serif;--fb:'Public Sans','Segoe UI',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08142B;--alt:#0C1B38;--surface:#10224A;--ink:#EAF0FB;--mute:#9DB0CF;--line:#223764;--hbg:rgba(8,20,43,.92);--cobalt:#5B8EF5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#08142B;--alt:#0C1B38;--surface:#10224A;--ink:#EAF0FB;--mute:#9DB0CF;--line:#223764;--hbg:rgba(8,20,43,.92);--cobalt:#5B8EF5;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--fb);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hbg);z-index:60}
+h1,h2,h3{font-family:var(--fd);line-height:1.15;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0}
+.alt{background:var(--alt)}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);max-width:20ch}
+.lead{color:var(--mute);max-width:58ch;margin:1rem 0 0}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:8px;font:600 .95rem var(--fb);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,border-color .2s}
+.btn.p{background:var(--cobalt);color:#fff}.btn.p:hover{background:#174cb8}
+.btn.g{border-color:rgba(255,255,255,.4);color:#fff}.btn.g:hover{background:rgba(255,255,255,.1)}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--hbg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:70px;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font:700 1.2rem var(--fd);text-decoration:none;letter-spacing:-.02em}
+.logo svg{width:32px;height:32px}
+nav ul{display:flex;gap:1.9rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--mute)}nav a:hover{color:var(--ink)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:44px;height:44px;color:var(--ink);cursor:pointer}
+.hcta{padding:.6rem 1.1rem}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:clamp(3.5rem,8vw,6rem) 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.9rem);font-weight:700;max-width:16ch}
+.hero p{color:#B9C7E3;max-width:50ch;margin:1.4rem 0 2rem;font-size:1.15rem}
+.row{display:flex;gap:.9rem;flex-wrap:wrap}
+.net{width:100%;height:auto;display:block}
+.net line{stroke:#2C4C86;stroke-width:1.2}.net circle{fill:#12305F;stroke:#5B8EF5;stroke-width:1.5}
+.net .hot{fill:var(--teal);stroke:none}
+.hero .art{position:relative}
+.card-f{position:absolute;left:4%;bottom:6%;background:#fff;color:#0F1B33;border-radius:12px;padding:1rem 1.2rem;box-shadow:0 18px 40px rgba(0,0,0,.3);width:min(240px,70%);font-size:.85rem}
+.card-f b{font:600 .95rem var(--fd);display:block;margin-bottom:.5rem}
+.bars{display:flex;align-items:flex-end;gap:5px;height:44px}.bars i{flex:1;background:var(--cobalt);border-radius:3px 3px 0 0}.bars i:nth-child(odd){background:#8CB0F7}
+@media (prefers-reduced-motion:no-preference){.hero .wrap>*{animation:in .8s cubic-bezier(.2,.7,.2,1) both}.hero .art{animation-delay:.15s!important}@keyframes in{from{opacity:0;transform:translateY(16px)}}}
+/* stats */
+.stats{background:var(--navy2);color:#fff;padding:2.2rem 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.stats b{font:700 2.1rem var(--fd);display:block}.stats span{color:#B9C7E3;font-size:.92rem}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);margin-top:3rem;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.svc article{padding:2rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s}
+.svc article:nth-child(3n){border-right:0}.svc article:nth-child(n+4){border-bottom:0}
+.svc article:hover{background:var(--alt)}
+.ic{width:46px;height:46px;border-radius:10px;background:var(--navy);display:grid;place-items:center;margin-bottom:1.2rem}
+.ic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:1.2rem;margin-bottom:.5rem}.svc p{margin:0;color:var(--mute);font-size:.98rem}
+/* industries */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:2.5rem 0 1.5rem}
+.tabs button{font:600 .92rem var(--fb);padding:.65rem 1.2rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(1.5rem,4vw,2.8rem);align-items:center}
+.panel[hidden]{display:none}
+.panel h3{font-size:1.6rem;margin-bottom:.8rem}.panel p{color:var(--mute);margin:0 0 1rem}
+.panel ul{margin:0;padding:0;list-style:none;display:grid;gap:.7rem}
+.panel li{padding-left:1.7rem;position:relative}
+.panel li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--teal)}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.case .top{height:120px;background:linear-gradient(135deg,var(--navy),var(--cobalt));padding:1.2rem 1.5rem;color:#fff;font:600 .9rem var(--fb);display:flex;align-items:flex-end}
+.case:nth-child(2) .top{background:linear-gradient(135deg,var(--navy2),var(--teal))}
+.case:nth-child(3) .top{background:linear-gradient(135deg,#0A1F44,#3B6FD8)}
+.case div.b{padding:1.5rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
+.case h3{font-size:1.15rem}.case p{margin:0;color:var(--mute);font-size:.97rem}
+.case strong{font:700 1.5rem var(--fd);color:var(--cobalt)}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.vals{display:grid;gap:1.4rem;margin-top:2rem}
+.vals h3{font-size:1.05rem;margin-bottom:.2rem}.vals p{margin:0;color:var(--mute);font-size:.97rem}
+.hq{background:var(--navy);color:#fff;border-radius:16px;padding:2.5rem}
+.hq h3{font-size:1.5rem;margin-bottom:1rem}.hq p{color:#B9C7E3;margin:0 0 1.2rem}
+.hq dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.2rem;font-size:.95rem}.hq dt{color:#8CB0F7}.hq dd{margin:0}
+/* careers */
+.cta{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;border-radius:18px;padding:clamp(2rem,5vw,3.5rem);display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta h2{max-width:22ch}.cta p{color:#B9C7E3;margin:.8rem 0 0;max-width:48ch}
+/* contact */
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:3.5rem}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(1.3rem,3vw,2.2rem)}
+label{display:grid;gap:.4rem;font-weight:600;font-size:.9rem}
+.full{grid-column:1/-1}
+input,select,textarea{font:400 1rem var(--fb);padding:.8rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+#ok{grid-column:1/-1;margin:0;color:var(--teal);font-weight:600}
+/* footer */
+footer{background:var(--navy);color:#B9C7E3;padding:3.5rem 0 2rem;font-size:.93rem}
+.fg{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:2.5rem}
+footer h4{color:#fff;font:600 .95rem var(--fd);margin:0 0 .9rem}footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.legal{border-top:1px solid #223764;margin-top:2.5rem;padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* responsive */
+@media (max-width:980px){
+.hero .wrap,.about,.contact,.panel{grid-template-columns:1fr}
+.hero .art{max-width:520px}
+.svc,.cases{grid-template-columns:1fr 1fr}
+.svc article{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.svc article:nth-child(2n){border-right:0!important}.svc article:nth-child(n+5){border-bottom:0!important}
+.stats .wrap{grid-template-columns:1fr 1fr}.fg{grid-template-columns:1fr 1fr}
+.menu{display:grid;place-items:center}
+nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);display:none}
+nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem}nav li a{display:block;padding:.8rem 0;font-size:1.05rem}
+.hcta{display:none}}
+@media (max-width:620px){.svc,.cases,form,.fg{grid-template-columns:1fr}.svc article{border-right:0!important;border-bottom:1px solid var(--line)!important}.svc article:last-child{border-bottom:0!important}.stats b{font-size:1.7rem}.btn{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 010-8 5 5 0 019.5-1A3.5 3.5 0 0117 18z"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></symbol>
+<symbol id="i-data" viewBox="0 0 24 24"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></symbol>
+<symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></symbol>
+<symbol id="i-ops" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0114-5M20 12a8 8 0 01-14 5M18 3v4h-4M6 21v-4h4"/></symbol>
+</defs></svg>
+
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top" aria-label="Datacervix Software Technology home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0A1F44"/><path d="M9 9h5a7 7 0 010 14H9z" fill="none" stroke="#fff" stroke-width="2.8" stroke-linejoin="round"/><circle cx="24" cy="23" r="2.4" fill="#12B5A6"/></svg>Datacervix</a>
+<nav id="nav" aria-label="Main"><ul>
+<li><a href="#services">Services</a></li><li><a href="#industries">Industries</a></li><li><a href="#work">Case studies</a></li><li><a href="#about">About</a></li><li><a href="#careers">Careers</a></li></ul></nav>
+<a class="btn p hcta" href="#contact">Talk to us</a>
+<button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="wrap">
+<div>
+<h1>Technology that moves your business forward</h1>
+<p>Datacervix Software Technology is a Hyderabad-based software and IT services company. Our 200+ professionals help enterprises in India, the US, Europe and the Middle East modernise, run and grow with technology.</p>
+<div class="row"><a class="btn p" href="#contact">Start a project</a><a class="btn g" href="#services">Explore services</a></div>
+</div>
+<div class="art" aria-hidden="true">
+<svg class="net" viewBox="0 0 480 420"><g>
+<line x1="80" y1="90" x2="220" y2="60"/><line x1="220" y1="60" x2="380" y2="110"/><line x1="80" y1="90" x2="150" y2="210"/><line x1="220" y1="60" x2="260" y2="190"/><line x1="380" y1="110" x2="260" y2="190"/><line x1="150" y1="210" x2="260" y2="190"/><line x1="260" y1="190" x2="400" y2="290"/><line x1="150" y1="210" x2="110" y2="330"/><line x1="260" y1="190" x2="250" y2="340"/><line x1="110" y1="330" x2="250" y2="340"/><line x1="250" y1="340" x2="400" y2="290"/>
+<circle cx="80" cy="90" r="12"/><circle cx="220" cy="60" r="16"/><circle cx="380" cy="110" r="12"/><circle cx="150" cy="210" r="14"/><circle class="hot" cx="260" cy="190" r="20"/><circle cx="400" cy="290" r="14"/><circle cx="110" cy="330" r="11"/><circle cx="250" cy="340" r="15"/></g></svg>
+<div class="card-f"><b>Release health</b><div class="bars"><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:85%"></i><i style="height:96%"></i></div></div>
+</div>
+</div>
+</div>
+
+<div class="stats"><div class="wrap">
+<div><b>200+</b><span>Technology professionals</span></div>
+<div><b>15+ years</b><span>Delivering enterprise software</span></div>
+<div><b>120+</b><span>Platforms built and supported</span></div>
+<div><b>4 regions</b><span>India, US, Europe, Middle East</span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<h2>Software and IT services for the modern enterprise</h2>
+<p class="lead">From first prototype to 24/7 operations, one team owns the outcome.</p>
+<div class="svc">
+<article><div class="ic"><svg><use href="#i-code"/></svg></div><h3>Software development</h3><p>Custom web, mobile and enterprise applications delivered by dedicated teams with clear milestones.</p></article>
+<article><div class="ic"><svg><use href="#i-cloud"/></svg></div><h3>Cloud and migration</h3><p>Move workloads to AWS, Azure or Google Cloud with cost controls and minimal downtime.</p></article>
+<article><div class="ic"><svg><use href="#i-data"/></svg></div><h3>Data and analytics</h3><p>Modern data platforms, pipelines and dashboards that turn records into decisions.</p></article>
+<article><div class="ic"><svg><use href="#i-ai"/></svg></div><h3>AI and automation</h3><p>Practical machine learning, copilots and workflow automation, tested before they reach users.</p></article>
+<article><div class="ic"><svg><use href="#i-ops"/></svg></div><h3>DevOps and managed services</h3><p>CI/CD, monitoring and round-the-clock support with defined service levels.</p></article>
+<article><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Quality and security</h3><p>Test automation, performance engineering and security reviews built into every sprint.</p></article>
+</div></div></section>
+
+<section id="industries" class="alt"><div class="wrap">
+<h2>Deep experience in regulated, high-volume industries</h2>
+<div class="tabs" role="tablist" aria-label="Industries">
+<button role="tab" aria-selected="true" aria-controls="p0" id="t0">Banking and insurance</button>
+<button role="tab" aria-selected="false" aria-controls="p1" id="t1">Healthcare and life sciences</button>
+<button role="tab" aria-selected="false" aria-controls="p2" id="t2">Retail and logistics</button>
+<button role="tab" aria-selected="false" aria-controls="p3" id="t3">Telecom and media</button>
+</div>
+<div class="panel" id="p0" role="tabpanel" aria-labelledby="t0"><div><h3>Modernise core systems without stopping the business</h3><p>We help banks and insurers replace legacy platforms in stages, with compliance built in.</p></div><ul><li>Digital onboarding and payments</li><li>Claims and policy administration</li><li>Risk, fraud and regulatory reporting</li></ul></div>
+<div class="panel" id="p1" role="tabpanel" aria-labelledby="t1" hidden><div><h3>Software that clinicians and patients can rely on</h3><p>Secure, privacy-first applications for providers, payers and pharma teams.</p></div><ul><li>Patient and provider portals</li><li>Clinical data integration (HL7, FHIR)</li><li>Trial and supply-chain analytics</li></ul></div>
+<div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden><div><h3>Commerce and supply chains that scale at peak</h3><p>Platforms that stay fast during sales events and give operations real-time visibility.</p></div><ul><li>Omnichannel commerce</li><li>Warehouse and fleet systems</li><li>Demand forecasting</li></ul></div>
+<div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden><div><h3>Reliable platforms for millions of subscribers</h3><p>Billing, streaming and network software engineered for volume and uptime.</p></div><ul><li>Billing and OSS/BSS modernisation</li><li>Streaming and content platforms</li><li>Customer experience analytics</li></ul></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Results our clients can measure</h2>
+<div class="cases">
+<article class="case"><div class="top">Banking</div><div class="b"><strong>40% faster</strong><h3>Loan approvals on a new digital platform</h3><p>We rebuilt origination for a regional bank, cutting turnaround from days to hours.</p></div></article>
+<article class="case"><div class="top">Healthcare</div><div class="b"><strong>2.5M records</strong><h3>Unified patient data across 30 hospitals</h3><p>A cloud data platform now gives care teams one trusted view of each patient.</p></div></article>
+<article class="case"><div class="top">Retail</div><div class="b"><strong>35% lower cost</strong><h3>Cloud migration for a national retailer</h3><p>Moved 90 applications to the cloud with zero downtime during peak season.</p></div></article>
+</div></div></section>
+
+<section id="about" class="alt"><div class="wrap about">
+<div>
+<h2>Built in Hyderabad, trusted worldwide</h2>
+<p class="lead">We started as a small technology team and grew into a 200-plus person company by doing the work well and staying accountable for it.</p>
+<div class="vals">
+<div><h3>Quality first</h3><p>Senior experts stay close to every project, from planning to release.</p></div>
+<div><h3>Transparent delivery</h3><p>Shared dashboards, weekly demos and honest reporting on risks.</p></div>
+<div><h3>Long-term partnership</h3><p>Most of our clients have worked with us for more than five years.</p></div>
+</div></div>
+<div class="hq"><h3>Our home base</h3><p>Our office is in Nanakramguda, part of Hyderabad's technology corridor, close to talent and aligned to global time zones.</p>
+<dl><dt>Office</dt><dd>Nanakramguda Village, Serilingampally Mandal, Hyderabad-500032, Telangana, India</dd><dt>Team</dt><dd>200+ technology professionals</dd><dt>Coverage</dt><dd>IST, GMT and US overlap hours</dd></dl></div>
+</div></section>
+
+<section id="careers"><div class="wrap"><div class="cta">
+<div><h2>Build your career with us</h2><p>Work on enterprise products, learn from senior experts and grow through structured training and certifications.</p></div>
+<a class="btn p" href="#contact">See open roles</a>
+</div></div></section>
+
+<section id="contact" class="alt"><div class="wrap contact">
+<div><h2>Let's talk about your project</h2><p class="lead">Tell us what you want to build. An engineering lead will reply within one business day.</p>
+<p class="lead"><strong>hello@datacervix.com</strong><br>+91 40 0000 0000<br>Nanakramguda Village, Serilingampally Mandal, Hyderabad-500032, Telangana, India</p></div>
+<form id="f">
+<label>Full name<input name="n" required autocomplete="name"></label>
+<label>Work email<input type="email" name="e" required autocomplete="email"></label>
+<label>Company<input name="c" autocomplete="organization"></label>
+<label>I'm interested in<select name="s"><option>Software development</option><option>Cloud and migration</option><option>Data and analytics</option><option>AI and automation</option><option>Managed services</option></select></label>
+<label class="full">How can we help?<textarea name="m" required></textarea></label>
+<div class="full"><button class="btn p" type="submit">Send message</button></div>
+<p id="ok" role="status" hidden>Thanks. We have your message and will reply within one business day.</p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fg">
+<div><h4>Datacervix Software Technology</h4><p>Software and IT services from Hyderabad, India.</p></div>
+<div><h4>Services</h4><ul><li><a href="#services">Software development</a></li><li><a href="#services">Cloud</a></li><li><a href="#services">Data and AI</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#work">Case studies</a></li><li><a href="#careers">Careers</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="#contact">Get in touch</a></li><li>Nanakramguda Village, Serilingampally Mandal, Hyderabad-500032, Telangana, India</li></ul></div>
+</div>
+<div class="legal"><span>© 2026 Datacervix Software Technology. All rights reserved.</span><span>Privacy policy · Terms</span></div>
+</div></footer>
+
+<script>
+const m=document.getElementById('menu'),n=document.getElementById('nav');
+m.addEventListener('click',()=>{const o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)});
+n.addEventListener('click',e=>{if(e.target.tagName==='A'){n.classList.remove('open');m.setAttribute('aria-expanded','false')}});
+const tabs=[...document.querySelectorAll('[role=tab]')];
+tabs.forEach((t,i)=>t.addEventListener('click',()=>{tabs.forEach((x,j)=>{x.setAttribute('aria-selected',i===j);document.getElementById('p'+j).hidden=i!==j})}));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();e.target.reset();const o=document.getElementById('ok');o.hidden=false});
+</script>
+</body>
+</html>
